@@ -7,9 +7,12 @@ Important note: You can enter the application only through Facebook login and th
 This application was awarded among the 10 best Android applications of the 2017-2018 class of Applied Informatics in University of Macedonia.
 
 Screenshots of the app:
+
 MainActivity:
 ![Main Activity Screenshot](https://drive.google.com/drive/folders/1sJbb932nhGdUDHVk-u-EdMjPfpX5MSQ7)
+
 ModelViewActivity (View Mode):
 ![Model View Activity View Mode Screenshot](https://drive.google.com/drive/folders/1sJbb932nhGdUDHVk-u-EdMjPfpX5MSQ7)
+
 ModelViewActivity (Edit Mode):
 ![Model View Activity View Mode Screenshot](https://drive.google.com/drive/folders/1sJbb932nhGdUDHVk-u-EdMjPfpX5MSQ7)
