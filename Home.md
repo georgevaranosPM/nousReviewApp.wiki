@@ -9,7 +9,7 @@ This application was awarded among the 10 best Android applications of the 2017-
 Screenshots of the app:
 
 MainActivity:
-![Main Activity Screenshot](https://drive.google.com/file/d/1Bo9rO5MgiERUW-iZgafEeLOQod_omeQm/view?usp=sharing)
+![Main Activity Screenshot](https://photos.google.com/share/AF1QipOWFhPFXGFl80QvBTkOcpt81rCd7TXmNNzetNwnc3O0nLQdD6VPe70OuQbXYSkcig/photo/AF1QipPFSIyZuDZfG7Aaf3hecnouspC2ygz928l8ACan?key=bDMtRk81Y0s5REVQc0kxMF9hUDdQTjlfbjJycVNB)
 
 ModelViewActivity (View Mode):
 ![Model View Activity View Mode Screenshot](https://drive.google.com/file/d/1BstuEaD7AK8vKQ4toh-AvGmOx0n-34l6/view?usp=sharing)
