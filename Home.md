@@ -9,10 +9,10 @@ This application was awarded among the 10 best Android applications of the 2017-
 Screenshots of the app:
 
 MainActivity:
-![Main Activity Screenshot](https://ibb.co/gV3435s)
+![Main Activity Screenshot](https://i.ibb.co/9tNZNFR/Screenshot-2020-10-07-10-04-41-025-com-nousanimation-nousreview.jpg)
 
 ModelViewActivity (View Mode):
-![Model View Activity View Mode Screenshot](https://ibb.co/NmqGMV9)
+![Model View Activity View Mode Screenshot](https://i.ibb.co/BrJY9zy/Screenshot-2020-10-07-10-05-01-969-com-nousanimation-nousreview.jpg)
 
 ModelViewActivity (Edit Mode):
-![Model View Activity View Mode Screenshot](https://ibb.co/2hHL49R)
+![Model View Activity View Mode Screenshot](https://i.ibb.co/g9hXK2Q/Screenshot-2020-10-07-10-06-28-992-com-nousanimation-nousreview.jpg)
